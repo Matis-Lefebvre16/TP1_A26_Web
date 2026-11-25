@@ -10,9 +10,27 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
 
-        
+        <style type="text/tailwindcss">
+            @theme {
+                --font-slab: "Roboto Slab", Georgia, serif;
+                --color-midnight: #02062c;
+            }
+        </style>
     </head>
-    <body>
-        
+    <body class="bg-midnight text-white">
+        <header class="sticky top-0 z-50 border-b border-white/10 bg-midnight/70 backdrop-blur-md">
+            <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-3 px-7 py-4">
+                <a href="index.html" class="font-slab text-3xl font-semibold tracking-tight">
+                    Mili<span class="text-cyan-300">.</span>
+                </a>
+                <nav class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium">
+                    <a href="index.html" class="relative text-white/65">Accueil</a>
+                    <a href="histoire.html" class="relative text-white/65">Histoire</a>
+                    <a href="galerie.html" class="relative text-white/65">Galerie</a>
+                    <a href="dossiers.html" class="relative text-white/65">Dossiers</a>
+                    <a href="ressources.html" class="relative text-white/65">Ressources</a>
+                </nav>
+            </div>
+        </header>
     </body>
 </html>
