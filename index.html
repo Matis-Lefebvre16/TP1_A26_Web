@@ -3,8 +3,10 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Mili — Archive</title>
-        <link href="styles.css" rel="stylesheet">
+        <title>Accueil · Mili — Archive</title>
+        <meta name="description" content="Archive documentaire non officielle consacree au groupe japonais Mili.">
+        <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+        <link href="styles/styles.css" rel="stylesheet">
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +19,8 @@
             }
         </style>
     </head>
-    <body class="bg-midnight text-white">
+
+    <body id="haut" class="bg-midnight text-white">
         <header class="sticky top-0 z-50 border-b border-white/10 bg-midnight/70 backdrop-blur-md">
             <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-3 px-7 py-4">
                 <a href="index.html" class="font-slab text-3xl font-semibold">
@@ -27,20 +30,24 @@
                     <div class="container mx-auto">
                         <input type="checkbox" id="menu" class="peer hidden">
                         <label for="menu" class="block cursor-pointer text-right text-3xl text-white md:hidden">☰</label>
-                        
-                        <ul class="hidden flex-col gap-4 peer-checked:flex md:flex md:flex-row md:justify-end md:gap-6">
-                            <li><a href="index.html" class="relative text-white/65">Accueil</a></li>
-                            <li><a href="pages/histoire.html" class="relative text-white/65">Histoire</a></li>
-                            <li><a href="pages/galerie.html" class="relative text-white/65">Galerie</a></li>
-                            <li><a href="pages/dossiers.html" class="relative text-white/65">Dossiers</a></li>
-                            <li><a href="pages/ressources.html" class="relative text-white/65">Ressources</a></li>
-                            <li><a href="ressources.html" class="relative text-white/65 border border-lg rounded-full p-2 bg-cyan-950">À Propos</a></li>
+
+                        <ul class="hidden flex-col gap-4 peer-checked:flex md:flex md:flex-row md:items-center md:justify-end md:gap-6">
+                            <li><a href="index.html" aria-current="page" class="relative text-cyan-300 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Accueil</a></li>
+                            <li><a href="pages/histoire.html" class="relative text-white/65 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Histoire</a></li>
+                            <li><a href="pages/galerie.html" class="relative text-white/65 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Galerie</a></li>
+                            <li><a href="pages/dossiers.html" class="relative text-white/65 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Dossiers</a></li>
+                            <li><a href="pages/ressources.html" class="relative text-white/65 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Ressources</a></li>
+                            <li>
+                                <button type="button" commandfor="a-propos" command="show-modal" class="cursor-pointer rounded-full border border-white/10 bg-cyan-950 p-2 text-sm font-medium text-white/65 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">
+                                    À propos
+                                </button>
+                            </li>
                         </ul>
                     </div>
                 </nav>
             </div>
         </header>
-        <section id="accueil" class="relative isolate overflow-hidden bg-midnight bg-[url('Images/image-hero.jpg')] bg-cover bg-center bg-no-repeat px-7 py-32 sm:py-44">
+        <section id="accueil" class="relative isolate overflow-hidden bg-midnight bg-[url('images/hero.jpg')] bg-cover bg-center bg-no-repeat px-7 py-32 sm:py-44">
             <div class="absolute inset-0 -z-10 bg-linear-to-b from-midnight/60 via-midnight/40 to-midnight"></div>
 
             <div class="mx-auto max-w-6xl">
@@ -50,57 +57,70 @@
                     Discographie, histoire, galerie des œuvres de l'artiste, dossiers et
                     ressources pertinentes.
                 </p>
-                <a href="#histoire" class="mt-10 inline-flex items-center gap-2 rounded-full bg-cyan-300 px-6 py-3 text-sm font-semibold text-midnight hover:bg-cyan-200">
+                <a href="#histoire" class="mt-10 inline-flex items-center gap-2 rounded-full bg-cyan-300 px-6 py-3 text-sm font-semibold text-midnight transition-colors duration-300 hover:bg-cyan-200 focus:outline-none focus:ring-2 focus:ring-cyan-300">
                     Explorer l'artiste
                     <span aria-hidden="true">→</span>
                 </a>
             </div>
         </section>
-        <section id="histoire" class="relative scroll-mt-24 overflow-hidden bg-[url('Images/To_Kill_a_Living_Book.jpg')] bg-cover bg-center bg-no-repeat">
+
+        <section id="histoire" class="relative scroll-mt-24 overflow-hidden bg-[url('images/to-kill-a-living-book.jpg')] bg-cover bg-center bg-no-repeat">
             <div class="bg-blue-950/50 px-7 py-24 backdrop-blur-sm">
                 <div class="mx-auto max-w-6xl">
                     <p class="text-xs uppercase text-cyan-200/80">01 — Histoire</p>
                     <h2 class="mt-5 max-w-2xl font-slab text-4xl font-semibold sm:text-5xl">L'histoire de Mili et le chemin parcouru</h2>
-                    <p class="mt-6 max-w-xl text-white/70">Placeholder</p>
-                    <a href="histoire.html" class="group mt-8 inline-flex items-center gap-2 border-b border-cyan-300/40 pb-1 text-sm font-medium text-cyan-200 hover:border-cyan-300 hover:text-white">Lire la suite →</a>
+                    <p class="mt-6 max-w-xl text-white/70">
+                        Formé à Tokyo en août&nbsp;2012, le groupe publie d'abord ses
+                        propres disques avant de devenir l'un des noms les plus demandés de la
+                        musique de jeu vidéo japonaise. Cinq membres, quatre albums studio et
+                        une quinzaine d'années de commandes.
+                    </p>
+                    <a href="pages/histoire.html" class="group mt-8 inline-flex items-center gap-2 border-b border-cyan-300/40 pb-1 text-sm font-medium text-cyan-200 transition-colors duration-300 hover:border-cyan-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Lire la suite →</a>
                 </div>
             </div>
         </section>
-        <section id="galerie" class="relative overflow-hidden bg-[url('Images/CityBlue.webp')] bg-cover bg-center bg-no-repeat">
+
+        <section id="galerie" class="relative overflow-hidden bg-[url('images/city-blue.webp')] bg-cover bg-center bg-no-repeat">
             <div class="bg-blue-950/50 px-7 py-24 backdrop-blur-sm">
                 <div class="mx-auto max-w-6xl">
                     <p class="text-xs uppercase text-cyan-200/80">02 — Galerie</p>
                     <h2 class="mt-5 max-w-2xl font-slab text-4xl font-semibold sm:text-5xl">Discographie et œuvres de Mili</h2>
-                    <p class="mt-6 max-w-xl text-white/70">Placeholder</p>
-                    <a href="galerie.html" class="group mt-8 inline-flex items-center gap-2 border-b border-cyan-300/40 pb-1 text-sm font-medium text-cyan-200 hover:border-cyan-300 hover:text-white">Parcourir la galerie →</a>
+                    <p class="mt-6 max-w-xl text-white/70">
+                        Six pochettes classées par date, de <em>Mag Mell</em> en 2014 aux
+                        musiques écrites pour <em>Limbus Company</em>. Chaque légende
+                        précise l'année, la nature du disque et le projet auquel il se
+                        rattache.
+                    </p>
+                    <a href="pages/galerie.html" class="group mt-8 inline-flex items-center gap-2 border-b border-cyan-300/40 pb-1 text-sm font-medium text-cyan-200 transition-colors duration-300 hover:border-cyan-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Parcourir la galerie →</a>
                 </div>
             </div>
         </section>
-        <section id="dossiers" class="relative overflow-hidden bg-[url('Images/Entertainment.png')] bg-cover bg-center bg-no-repeat">
+
+        <section id="dossiers" class="relative overflow-hidden bg-[url('images/entertainment.webp')] bg-cover bg-center bg-no-repeat">
             <div class="bg-blue-950/50 px-7 py-24 backdrop-blur-sm">
                 <div class="mx-auto max-w-6xl">
                     <p class="text-xs uppercase text-cyan-200/80">03 — Dossiers</p>
-                    <h2 class="mt-5 max-w-2xl font-slab text-4xl font-semibold sm:text-5xl">
-                        Articles courts et aspects approfondis de Mili
-                    </h2>
-                    <p class="mt-6 max-w-xl text-white/70">Placeholder</p>
-                    <a href="dossiers.html" class="mt-8 inline-flex items-center gap-2 border-b border-cyan-300/40 pb-1 text-sm font-medium text-cyan-200 hover:border-cyan-300 hover:text-white">Voir les dossiers →</a>
+                    <h2 class="mt-5 max-w-2xl font-slab text-4xl font-semibold sm:text-5xl">Articles courts et aspects approfondis de Mili</h2>
+                    <p class="mt-6 max-w-xl text-white/70">Quatre textes brèves&nbsp;: l'origine du nom, emprunté à un conte des frères Grimm, la pratique de quatre langues dans une même chanson, le passage au jeu vidéo et un fossile qui porte le nom du groupe.</p>
+                    <a href="pages/dossiers.html" class="mt-8 inline-flex items-center gap-2 border-b border-cyan-300/40 pb-1 text-sm font-medium text-cyan-200 transition-colors duration-300 hover:border-cyan-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Voir les dossiers →</a>
                 </div>
             </div>
         </section>
-        <section id="ressources" class="relative overflow-hidden bg-[url('Images/CMAS.jpg')] bg-cover bg-center bg-no-repeat">
+
+        <section id="ressources" class="relative overflow-hidden bg-[url('images/cast-me-a-spell.jpg')] bg-cover bg-center bg-no-repeat">
             <div class="bg-blue-950/50 px-7 py-24 backdrop-blur-sm">
                 <div class="mx-auto max-w-6xl">
                     <p class="text-xs uppercase text-cyan-200/80">04 — Ressources</p>
                     <h2 class="mt-5 max-w-2xl font-slab text-4xl font-semibold sm:text-5xl">Liens utiles sur l'artiste</h2>
-                    <p class="mt-6 max-w-xl text-white/70">Placeholder</p>
-                    <a href="ressources.html" class="group mt-8 inline-flex items-center gap-2 border-b border-cyan-300/40 pb-1 text-sm font-medium text-cyan-200 hover:text-white">Consulter les ressources →</a>
+                    <p class="mt-6 max-w-xl text-white/70">Les canaux officiels du groupe, les plateformes d'écoute et la liste des sources qui ont servi à rédiger ce site.</p>
+                    <a href="pages/ressources.html" class="group mt-8 inline-flex items-center gap-2 border-b border-cyan-300/40 pb-1 text-sm font-medium text-cyan-200 transition-colors duration-300 hover:border-cyan-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Consulter les ressources →</a>
                 </div>
             </div>
         </section>
+        <a href="#haut" class="fixed bottom-4 right-4 z-50 inline-flex items-center gap-2 rounded-full border border-white/10 bg-cyan-950 p-2 text-xs uppercase text-white/65 transition duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Haut de page ↑</a>
         <footer class="border-t border-white/10 bg-midnight">
-            <div class="mx-auto max-w-6xl px-7 pb-10 pt-16">
-                <div class="grid gap-45 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-12">
+            <div class="mx-auto max-w-6xl px-7 pb-24 pt-16">
+                <div class="grid gap-10 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-12">
                     <div class="lg:col-span-5">
                         <p class="font-slab text-3xl font-semibold">Mili<span class="text-cyan-300">.</span></p>
                         <p class="mt-4 max-w-sm text-sm text-white/55">Archive documentaire indépendante consacrée à l'artiste. Site de fan, aucun lien avec l'artiste, son label ou ses ayants droit.</p>
@@ -108,19 +128,54 @@
                     <nav class="lg:col-span-3">
                         <h3 class="text-xs uppercase text-white/35">Navigation</h3>
                         <ul class="mt-5 space-y-3 text-sm">
-                            <li><a href="index.html"      class="text-white/65">Accueil</a></li>
-                            <li><a href="histoire.html"   class="text-white/65">Histoire</a></li>
-                            <li><a href="galerie.html"    class="text-white/65">Galerie</a></li>
-                            <li><a href="dossiers.html"   class="text-white/65">Dossiers</a></li>
-                            <li><a href="ressources.html" class="text-white/65">Ressources</a></li>
+                            <li><a href="index.html" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Accueil</a></li>
+                            <li><a href="pages/histoire.html" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Histoire</a></li>
+                            <li><a href="pages/galerie.html" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Galerie</a></li>
+                            <li><a href="pages/dossiers.html" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Dossiers</a></li>
+                            <li><a href="pages/ressources.html" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Ressources</a></li>
                         </ul>
                     </nav>
+                    <div class="lg:col-span-4">
+                        <h3 class="text-xs uppercase text-white/35">Le groupe</h3>
+                        <ul class="mt-5 space-y-3 text-sm">
+                            <li><a href="https://projectmili.com/" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Site officiel</a></li>
+                            <li><a href="https://www.youtube.com/@ProjectMili" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Chaîne YouTube</a></li>
+                            <li><a href="https://project-mili.bandcamp.com/" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Bandcamp</a></li>
+                        </ul>
+                    </div>
                 </div>
                 <div class="flex flex-col gap-4 pt-8 sm:flex-row sm:items-center sm:justify-between">
-                    <p class="text-xs uppercase text-white/35">© 2026 Archive Mili · Site de fans non officiel</p>
-                    <a href="#accueil" class="text-xs uppercase text-white/35 hover:text-cyan-300">Retour en haut ↑</a>
+                    <p class="text-xs uppercase text-white/35">&copy;&nbsp;2026 Archive Mili · Site de fans non officiel</p>
+                    <a href="#haut" class="inline-flex text-xs uppercase text-white/35 transition duration-300 hover:-translate-y-2 hover:text-cyan-300">Retour en haut ↑</a>
                 </div>
             </div>
         </footer>
+        <dialog id="a-propos" aria-labelledby="titre-a-propos" class="mx-auto my-auto max-w-xl rounded-2xl border border-white/10 bg-midnight p-6 text-white">
+            <h2 id="titre-a-propos" class="font-slab text-3xl font-semibold">À propos</h2>
+            <p class="mt-4 text-sm text-white/65">Travail pratique réalisé dans le cadre du cours de développement web, au Cégep Saint-Jean-sur-Richelieu.</p>
+
+            <ul class="mt-6 grid gap-4 sm:grid-cols-2">
+                <li class="flex items-center gap-4 rounded-2xl border border-white/10 p-6">
+                    <img src="images/portrait-matis.svg" alt="Portrait de Matis Lefebvre" width="200" height="200" class="h-16 w-16 rounded-full">
+                    <div>
+                        <p class="text-sm font-semibold">Matis Lefebvre</p>
+                        <a href="mailto:darkevune@gmail.com" class="text-sm text-cyan-300 transition-colors duration-300 hover:text-white">darkevune@gmail.com</a>
+                    </div>
+                </li>
+                <li class="flex items-center gap-4 rounded-2xl border border-white/10 p-6">
+                    <img src="images/portrait-gabriel.svg" alt="Portrait de Gabriel D." width="200" height="200" class="h-16 w-16 rounded-full">
+                    <div>
+                        <p class="text-sm font-semibold">Gabriel D.</p>
+                        <a href="mailto:2648944@cstjean.qc.ca" class="text-sm text-cyan-300 transition-colors duration-300 hover:text-white">2648944@cstjean.qc.ca</a>
+                    </div>
+                </li>
+            </ul>
+            <p class="mt-6 text-sm text-white/65">Date de réalisation&nbsp;: décembre&nbsp;2026<br> Lieu&nbsp;: Cégep Saint-Jean-sur-Richelieu</p>
+            <form method="dialog" class="mt-6">
+                <button type="submit" class="cursor-pointer inline-flex items-center gap-2 rounded-full bg-cyan-300 px-6 py-3 text-sm font-semibold text-midnight transition-colors duration-300 hover:bg-cyan-200 focus:outline-none focus:ring-2 focus:ring-cyan-300">
+                    Fermer
+                </button>
+            </form>
+        </dialog>
     </body>
 </html>

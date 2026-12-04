@@ -3,8 +3,10 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Mili — Archive</title>
-        <link href="styles.css" rel="stylesheet">
+        <title>Ressources · Mili — Archive</title>
+        <meta name="description" content="Liens officiels de Mili et sources utilisees pour cette archive documentaire.">
+        <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+        <link href="../styles/styles.css" rel="stylesheet">
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,28 +19,187 @@
             }
         </style>
     </head>
-    <body class="bg-midnight text-white">
+
+    <body id="haut" class="bg-midnight text-white">
         <header class="sticky top-0 z-50 border-b border-white/10 bg-midnight/70 backdrop-blur-md">
             <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-3 px-7 py-4">
-                <a href="index.html" class="font-slab text-3xl font-semibold">
+                <a href="../index.html" class="font-slab text-3xl font-semibold">
                     Mili<span class="text-cyan-300">.</span>
                 </a>
                 <nav class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium">
                     <div class="container mx-auto">
                         <input type="checkbox" id="menu" class="peer hidden">
                         <label for="menu" class="block cursor-pointer text-right text-3xl text-white md:hidden">☰</label>
-                        
-                        <ul class="hidden flex-col gap-4 peer-checked:flex md:flex md:flex-row md:justify-end md:gap-6">
-                            <li><a href="index.html" class="relative text-white/65">Accueil</a></li>
-                            <li><a href="pages/histoire.html" class="relative text-white/65">Histoire</a></li>
-                            <li><a href="pages/galerie.html" class="relative text-white/65">Galerie</a></li>
-                            <li><a href="pages/dossiers.html" class="relative text-white/65">Dossiers</a></li>
-                            <li><a href="pages/ressources.html" class="relative text-white/65">Ressources</a></li>
-                            <li><a href="ressources.html" class="relative text-white/65 border border-lg rounded-full p-2 bg-cyan-950">À Propos</a></li>
+
+                        <ul class="hidden flex-col gap-4 peer-checked:flex md:flex md:flex-row md:items-center md:justify-end md:gap-6">
+                            <li><a href="../index.html" class="relative text-white/65 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Accueil</a></li>
+                            <li><a href="histoire.html" class="relative text-white/65 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Histoire</a></li>
+                            <li><a href="galerie.html" class="relative text-white/65 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Galerie</a></li>
+                            <li><a href="dossiers.html" class="relative text-white/65 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Dossiers</a></li>
+                            <li><a href="ressources.html" aria-current="page" class="relative text-cyan-300 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Ressources</a></li>
+                            <li>
+                                <button type="button" commandfor="a-propos" command="show-modal" class="cursor-pointer rounded-full border border-white/10 bg-cyan-950 p-2 text-sm font-medium text-white/65 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">
+                                    À propos
+                                </button>
+                            </li>
                         </ul>
                     </div>
                 </nav>
             </div>
         </header>
+        <section id="accueil" class="relative isolate overflow-hidden bg-midnight bg-[url('../images/cast-me-a-spell.jpg')] bg-cover bg-center bg-no-repeat px-7 py-32">
+            <div class="absolute inset-0 -z-10 bg-linear-to-b from-midnight/60 via-midnight/40 to-midnight"></div>
+
+            <div class="mx-auto max-w-6xl">
+                <p class="text-xs uppercase text-cyan-200/80">04 — Ressources</p>
+                <h1 class="mt-5 max-w-2xl font-slab text-4xl font-semibold sm:text-5xl">Où écouter, où vérifier</h1>
+                <p class="mt-6 max-w-xl text-lg text-white/70">Les canaux officiels du groupe d'abord, puis les sources qui ont servi à rédiger ce site. Chaque lien est accompagné d'une courte description.</p>
+            </div>
+        </section>
+
+        <section class="px-7 py-24">
+            <div class="mx-auto max-w-6xl">
+                <h2 class="font-slab text-4xl font-semibold sm:text-5xl">Canaux officiels</h2>
+                <p class="mt-6 max-w-2xl text-white/70">
+                    Ces adresses sont gérées par le groupe lui-même. Ce sont les
+                    seules à considérer comme fiables pour les annonces et les sorties.
+                </p>
+
+                <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <div class="rounded-2xl border border-white/10 p-6 transition duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:shadow-lg">
+                    <h3 class="font-slab text-lg font-semibold">
+                        <a href="https://projectmili.com/" class="hover:text-cyan-300">Site officiel →</a>
+                    </h3>
+                    <p class="mt-4 text-sm text-white/65">La page <i>Works</i> recense, mois par mois, chaque commande acceptée par le groupe. C'est la source la plus précise pour dater une chanson.</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 p-6 transition duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:shadow-lg">
+                    <h3 class="font-slab text-lg font-semibold">
+                        <a href="https://www.youtube.com/@ProjectMili" class="hover:text-cyan-300">Chaîne YouTube →</a>
+                    </h3>
+                    <p class="mt-4 text-sm text-white/65">Les vidéos officielles, dont les clips animés par Ao Fujimori. C'est aussi là que paraissent les nouveautés avant les plateformes.</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 p-6 transition duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:shadow-lg">
+                    <h3 class="font-slab text-lg font-semibold">
+                        <a href="https://project-mili.bandcamp.com/" class="hover:text-cyan-300">Bandcamp →</a>
+                    </h3>
+                    <p class="mt-4 text-sm text-white/65">L'achat direct des albums, avec les paroles publiées piste par piste. Utile pour vérifier dans quelle langue un passage est chanté.</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 p-6 transition duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:shadow-lg">
+                    <h3 class="font-slab text-lg font-semibold">
+                        <a href="https://open.spotify.com/user/projectmili" class="hover:text-cyan-300">Spotify →</a>
+                    </h3>
+                    <p class="mt-4 text-sm text-white/65">Le catalogue en écoute continue, bandes originales de jeux comprises. Le point d'entrée le plus simple pour découvrir le groupe.</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 p-6 transition duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:shadow-lg">
+                    <h3 class="font-slab text-lg font-semibold">
+                        <a href="https://projectmili.store/" class="hover:text-cyan-300">Boutique officielle →</a>
+                    </h3>
+                    <p class="mt-4 text-sm text-white/65">Disques physiques, vinyles et objets dérivés vendus directement par le groupe.</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 p-6 transition duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:shadow-lg">
+                    <h3 class="font-slab text-lg font-semibold">
+                        <a href="https://www.instagram.com/projectmili/" class="hover:text-cyan-300">Instagram →</a>
+                    </h3>
+                    <p class="mt-4 text-sm text-white/65">Les visuels en avant-première et les coulisses du travail graphique du groupe.</p>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="border-t border-white/10 bg-white/3 px-7 py-24">
+            <div class="mx-auto max-w-2xl">
+                <h2 class="font-slab text-4xl font-semibold sm:text-5xl">Sources et crédits</h2>
+                <p class="mt-6 text-white/70">
+                    Les informations factuelles de ce site (dates, membres, discographie)
+                    proviennent des pages suivantes, consultées en décembre&nbsp;2026.
+                </p>
+
+                <ul class="mt-10 space-y-3">
+                    <li>
+                        <a href="https://projectmili.com/works" class="text-sm font-medium text-cyan-200 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Mili — <i>Works</i>, site officiel</a>
+                        <p class="mt-1 text-sm text-white/65">Historique mensuel des commandes de 2012 à aujourd'hui.</p>
+                    </li>
+                    <li>
+                        <a href="https://en.wikipedia.org/wiki/Mili_(band)" class="text-sm font-medium text-cyan-200 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">«&nbsp;Mili (band)&nbsp;», Wikipedia</a>
+                        <p class="mt-1 text-sm text-white/65">Chronologie détaillée, composition du groupe et classements Oricon.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.tunecore.co.jp/artists/project-mili?lang=en" class="text-sm font-medium text-cyan-200 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Fiche d'artiste TuneCore Japan</a>
+                        <p class="mt-1 text-sm text-white/65">Biographie officielle fournie par le distributeur du groupe.</p>
+                    </li>
+                    <li>
+                        <a href="https://project-mili.bandcamp.com/" class="text-sm font-medium text-cyan-200 transition-colors duration-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">Bandcamp officiel</a>
+                        <p class="mt-1 text-sm text-white/65">Dates de parution et listes de pistes vérifiées album par album.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <a href="#haut" class="fixed bottom-4 right-4 z-50 inline-flex items-center gap-2 rounded-full border border-white/10 bg-cyan-950 p-2 text-xs uppercase text-white/65 transition duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-300">
+            Haut de page ↑
+        </a>
+        <footer class="border-t border-white/10 bg-midnight">
+            <div class="mx-auto max-w-6xl px-7 pb-24 pt-16">
+                <div class="grid gap-10 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-12">
+                    <div class="lg:col-span-5">
+                        <p class="font-slab text-3xl font-semibold">Mili<span class="text-cyan-300">.</span></p>
+                        <p class="mt-4 max-w-sm text-sm text-white/55">Archive documentaire indépendante consacrée à l'artiste. Site de fan, aucun lien avec l'artiste, son label ou ses ayants droit.</p>
+                    </div>
+                    <nav class="lg:col-span-3">
+                        <h3 class="text-xs uppercase text-white/35">Navigation</h3>
+                        <ul class="mt-5 space-y-3 text-sm">
+                            <li><a href="../index.html" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Accueil</a></li>
+                            <li><a href="histoire.html" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Histoire</a></li>
+                            <li><a href="galerie.html" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Galerie</a></li>
+                            <li><a href="dossiers.html" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Dossiers</a></li>
+                            <li><a href="ressources.html" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Ressources</a></li>
+                        </ul>
+                    </nav>
+                    <div class="lg:col-span-4">
+                        <h3 class="text-xs uppercase text-white/35">Le groupe</h3>
+                        <ul class="mt-5 space-y-3 text-sm">
+                            <li><a href="https://projectmili.com/" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Site officiel</a></li>
+                            <li><a href="https://www.youtube.com/@ProjectMili" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Chaîne YouTube</a></li>
+                            <li><a href="https://project-mili.bandcamp.com/" class="text-white/65 transition-colors duration-300 hover:text-cyan-300">Bandcamp</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4 pt-8 sm:flex-row sm:items-center sm:justify-between">
+                    <p class="text-xs uppercase text-white/35">&copy;&nbsp;2026 Archive Mili · Site de fans non officiel</p>
+                    <a href="#haut" class="inline-flex text-xs uppercase text-white/35 transition duration-300 hover:-translate-y-2 hover:text-cyan-300">Retour en haut ↑</a>
+                </div>
+            </div>
+        </footer>
+        <dialog id="a-propos" aria-labelledby="titre-a-propos" class="mx-auto my-auto max-w-xl rounded-2xl border border-white/10 bg-midnight p-6 text-white">
+            <h2 id="titre-a-propos" class="font-slab text-3xl font-semibold">À propos</h2>
+            <p class="mt-4 text-sm text-white/65">
+                Travail pratique réalisé dans le cadre du cours de développement web,
+                au Cégep Saint-Jean-sur-Richelieu.
+            </p>
+
+            <ul class="mt-6 grid gap-4 sm:grid-cols-2">
+                <li class="flex items-center gap-4 rounded-2xl border border-white/10 p-6">
+                    <img src="../images/portrait-matis.svg" alt="Portrait de Matis Lefebvre" width="200" height="200" class="h-16 w-16 rounded-full">
+                    <div>
+                        <p class="text-sm font-semibold">Matis Lefebvre</p>
+                        <a href="mailto:darkevune@gmail.com" class="text-sm text-cyan-300 transition-colors duration-300 hover:text-white">darkevune@gmail.com</a>
+                    </div>
+                </li>
+                <li class="flex items-center gap-4 rounded-2xl border border-white/10 p-6">
+                    <img src="../images/portrait-gabriel.svg" alt="Portrait de Gabriel D." width="200" height="200" class="h-16 w-16 rounded-full">
+                    <div>
+                        <p class="text-sm font-semibold">Gabriel D.</p>
+                        <a href="mailto:2648944@cstjean.qc.ca" class="text-sm text-cyan-300 transition-colors duration-300 hover:text-white">2648944@cstjean.qc.ca</a>
+                    </div>
+                </li>
+            </ul>
+
+            <p class="mt-6 text-sm text-white/65">Date de réalisation&nbsp;: décembre&nbsp;2026<br> Lieu&nbsp;: Cégep Saint-Jean-sur-Richelieu</p>
+
+            <form method="dialog" class="mt-6">
+                <button type="submit" class="cursor-pointer inline-flex items-center gap-2 rounded-full bg-cyan-300 px-6 py-3 text-sm font-semibold text-midnight transition-colors duration-300 hover:bg-cyan-200 focus:outline-none focus:ring-2 focus:ring-cyan-300">
+                    Fermer
+                </button>
+            </form>
+        </dialog>
     </body>
 </html>
